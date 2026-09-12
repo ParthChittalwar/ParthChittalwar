@@ -24,7 +24,7 @@ Building strong foundations in Data Structures, Systems, and Modern Web Developm
   <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,tailwind,react,vite,nodejs,express,mongodb,postman,npm,git,github,linux,vscode,vercel,cloudflare&perline=8" />
 </p>
 
-
+---
 
 ### Core Computer Science
 
@@ -51,9 +51,10 @@ Building strong foundations in Data Structures, Systems, and Modern Web Developm
 <p align="center">
   <img height="170" src="https://github-readme-stats-sigma-vert-31.vercel.app/api/top-langs/?username=ParthChittalwar&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+
+
+
 ---
-
-
 
 
 # 🎯 Current Focus
