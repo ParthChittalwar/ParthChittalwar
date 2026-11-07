@@ -21,6 +21,7 @@ Building strong foundations in Data Structures, Systems, and Modern Web Developm
 # 💻 Tech Stack
 
 <p align="left">
+  <img height="170" src="https://github-readme-stats-sigma-vert-31.vercel.app/api?username=ParthChittalwar&show_icons=true&theme=tokyonight&hide_border=true" />
   <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,tailwind,react,vite,nodejs,express,mongodb,postman,npm,git,github,linux,vscode,vercel,cloudflare&perline=8" />
 </p>
 
